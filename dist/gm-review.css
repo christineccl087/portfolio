@@ -1,0 +1,12 @@
+.gm-final-review{padding:0 0 40px;margin-bottom:40px;border-bottom:1px solid var(--line);color:var(--ink)}
+.gm-final-review>#gm-review-heading{font-family:var(--body);font-size:12px;line-height:1.6;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--green)}
+.gm-review-quote{margin:24px 0 0;padding:28px 32px;background:var(--tint);border-left:2px solid var(--green);border-radius:3px}
+.gm-review-quote blockquote{margin:0}
+.gm-review-quote blockquote p{font-family:var(--display);font-size:clamp(23px,2.4vw,32px);line-height:1.45;letter-spacing:-.025em;max-width:1000px}
+.gm-review-quote figcaption{margin-top:20px;font-size:12px;color:#606b56}
+.gm-review-context{margin:28px 0 0;color:#62675e;font-size:18px;max-width:750px}
+.gm-outcome-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:36px}
+.gm-outcome-cards article{padding:24px 0 0;border-top:1px solid var(--line)}
+.gm-outcome-cards h3{font-family:var(--display);font-size:23px;font-weight:550;letter-spacing:-.03em;color:var(--ink);margin-bottom:16px}
+.gm-outcome-cards p{font-size:14px;line-height:1.65;color:#62675e}
+@media(max-width:650px){.gm-review-quote{padding:24px 20px}.gm-review-quote figcaption{font-size:11px;line-height:1.6}.gm-review-context{font-size:16px}.gm-outcome-cards{grid-template-columns:1fr;gap:24px;margin-top:30px}}
